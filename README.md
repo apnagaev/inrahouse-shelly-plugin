@@ -2,6 +2,8 @@
 
 Каждый экземпляр управляет одним реле. Shelly 1 Gen1 использует локальный HTTP, MQTT или оба протокола. Shelly 1 Gen3 использует MQTT RPC.
 
+**Каналы Nagaev Project** · [MAX](https://max.ru/channel_nagaevproject) · [Telegram](https://t.me/nagaevproject)
+
 ## Установка
 
 1. Скачайте [ZIP исходников ветки main](https://github.com/apnagaev/inrahouse-shelly-plugin/archive/refs/heads/main.zip). В Project Manager откройте **Плагины → Import**, загрузите ZIP и обновите страницу. При ручной установке распакуйте содержимое архива в каталог `plugins/shellyrelay` на сервере. Файл `manifest.json` должен лежать в корне этого каталога.
